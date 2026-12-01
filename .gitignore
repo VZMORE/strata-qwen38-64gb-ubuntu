@@ -1,0 +1,8 @@
+*.log
+.env
+.env.*
+!.env.example
+iq3s-plan.json
+Strata-data/
+.DS_Store
+Thumbs.db
